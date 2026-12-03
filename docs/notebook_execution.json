@@ -1,0 +1,9 @@
+{
+  "mode": "fresh-process Jupyter in-process kernel (socket-free)",
+  "code_cells": 15,
+  "executed": 15,
+  "errors": 0,
+  "image_outputs": 7,
+  "seconds": 3.624,
+  "python": "3.12.16"
+}

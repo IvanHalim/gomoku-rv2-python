@@ -1,0 +1,7 @@
+[
+  {"name":"Win in one", "moves":["f8","a1","g8","a2","h8","a3","i8","b1"], "description":"Black can complete an exact five at e8 or j8."},
+  {"name":"Open three", "moves":["f8","a1","g8","a2","h8","b1"], "description":"Black can create an open four; examine all defensive replies."},
+  {"name":"Forced block", "moves":["e8","f8","a1","g8","a3","h8","b1","i8"], "description":"White's four has one open end; Black must block j8."},
+  {"name":"Book opening", "moves":["h8","h10"], "description":"The canonical opening lookup uses board symmetries."},
+  {"name":"Quiet off-book", "moves":["a1","o15"], "description":"A quiet off-book position; recommendations are heuristic."}
+]

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rv2-gomoku"
+version = "1.0.0"
+description = "An educational Python port of maximrud/rv2's browser Gomoku solver"
+requires-python = ">=3.10"
+readme = "README.md"
+authors = [{name = "Python adaptation of maximrud/rv2"}]
+dependencies = []
+
+[project.optional-dependencies]
+learn = ["matplotlib>=3.8,<4", "nbformat>=5.10,<6", "nbclient>=0.10,<1", "ipykernel>=6.29,<8", "ipywidgets>=8.1,<9", "jupyterlab>=4,<5", "nbconvert>=7.16,<8"]
+dev = ["pytest>=8,<10", "build>=1,<2"]
+
+[project.scripts]
+rv2-gomoku = "rv2_gomoku.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rv2_gomoku = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

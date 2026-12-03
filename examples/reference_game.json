@@ -1,0 +1,268 @@
+{
+  "moves": [
+    "h8",
+    "h9",
+    "i9",
+    "i8",
+    "j7",
+    "j8",
+    "k7",
+    "h7",
+    "j6",
+    "i7",
+    "k9",
+    "l8",
+    "k8",
+    "k10",
+    "j9",
+    "i6",
+    "k5",
+    "k6",
+    "l7",
+    "i10",
+    "m7",
+    "n7",
+    "m6",
+    "n5",
+    "m9",
+    "l9",
+    "m8",
+    "m10",
+    "m5"
+  ],
+  "winner": 1,
+  "steps": [
+    {
+      "ply": 1,
+      "move": "h8",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 2,
+      "move": "h9",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 3,
+      "move": "i9",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 4,
+      "move": "i8",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 5,
+      "move": "j7",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 6,
+      "move": "j8",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 7,
+      "move": "k7",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 8,
+      "move": "h7",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 9,
+      "move": "j6",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 10,
+      "move": "i7",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 11,
+      "move": "k9",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 12,
+      "move": "l8",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 13,
+      "move": "k8",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 14,
+      "move": "k10",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 15,
+      "move": "j9",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 16,
+      "move": "i6",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 17,
+      "move": "k5",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 18,
+      "move": "k6",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 19,
+      "move": "l7",
+      "source": "book",
+      "state": 0,
+      "nodes": 0,
+      "limited": false
+    },
+    {
+      "ply": 20,
+      "move": "i10",
+      "source": "heuristic",
+      "state": 0,
+      "nodes": 15011,
+      "limited": true
+    },
+    {
+      "ply": 21,
+      "move": "m7",
+      "source": "tactical",
+      "state": 10,
+      "nodes": 1368,
+      "limited": false
+    },
+    {
+      "ply": 22,
+      "move": "n7",
+      "source": "tactical",
+      "state": -9,
+      "nodes": 156,
+      "limited": false
+    },
+    {
+      "ply": 23,
+      "move": "m6",
+      "source": "tactical",
+      "state": 8,
+      "nodes": 243,
+      "limited": false
+    },
+    {
+      "ply": 24,
+      "move": "n5",
+      "source": "tactical",
+      "state": -7,
+      "nodes": 18,
+      "limited": false
+    },
+    {
+      "ply": 25,
+      "move": "m9",
+      "source": "tactical",
+      "state": 6,
+      "nodes": 60,
+      "limited": false
+    },
+    {
+      "ply": 26,
+      "move": "l9",
+      "source": "tactical",
+      "state": -5,
+      "nodes": 4,
+      "limited": false
+    },
+    {
+      "ply": 27,
+      "move": "m8",
+      "source": "tactical",
+      "state": 4,
+      "nodes": 1,
+      "limited": false
+    },
+    {
+      "ply": 28,
+      "move": "m10",
+      "source": "tactical",
+      "state": -3,
+      "nodes": 2,
+      "limited": false
+    },
+    {
+      "ply": 29,
+      "move": "m5",
+      "source": "tactical",
+      "state": 2,
+      "nodes": 1,
+      "limited": false
+    }
+  ]
+}

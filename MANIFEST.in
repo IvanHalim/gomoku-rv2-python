@@ -1,0 +1,8 @@
+include README.md THIRD_PARTY_NOTICES.md requirements-tested.txt
+recursive-include docs *.md *.json *.txt
+recursive-include examples *.json
+recursive-include notebooks *.ipynb *.html
+recursive-include scripts *.py *.cjs
+recursive-include tests *.py *.json
+recursive-include vendor *.js *.json
+recursive-include src/rv2_gomoku/data *.json

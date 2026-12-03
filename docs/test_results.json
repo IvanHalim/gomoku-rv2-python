@@ -1,0 +1,9 @@
+{
+  "command": "python -m pytest tests -q --tb=short",
+  "passed": 1360,
+  "failed": 0,
+  "skipped": 0,
+  "elapsed_seconds": 3.5,
+  "oracle_cases": 1279,
+  "upstream_commit": "2b6129bac617a2bdc4a7f0735c1d0376e35f55d5"
+}

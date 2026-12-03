@@ -1,0 +1,47 @@
+{
+  "repository": "https://github.com/maximrud/rv2",
+  "commit": "2b6129bac617a2bdc4a7f0735c1d0376e35f55d5",
+  "retrieved": "2026-12-03",
+  "files": {
+    "vendor/rv2-js/board.js": {
+      "upstream_path": "docs/js/board.js",
+      "sha256": "de9f4a59ab89895e63386b7dcca91e658c41eb62515f307539ba012aa6f7348c",
+      "bytes": 17967
+    },
+    "vendor/rv2-js/edge.js": {
+      "upstream_path": "docs/js/edge.js",
+      "sha256": "a624988844da0b75d8424b8f92391bd1c6b15c4cc6acdd64a0d977ba29813f6b",
+      "bytes": 433
+    },
+    "vendor/rv2-js/figure.js": {
+      "upstream_path": "docs/js/figure.js",
+      "sha256": "9fab839749b05d4e7df1fb42bc73f597d820bc2cc0aefd29785e0f9fdb90b28f",
+      "bytes": 2653
+    },
+    "vendor/rv2-js/layout.js": {
+      "upstream_path": "docs/js/layout.js",
+      "sha256": "ab92168d14650043031f5b380575765187deceac6c8a0b667be1e3725be7f132",
+      "bytes": 17371
+    },
+    "vendor/rv2-js/line.js": {
+      "upstream_path": "docs/js/line.js",
+      "sha256": "31d86cca518adba946f05b9f71c03d27ad52b636eaf557a6d29002db253c0ecd",
+      "bytes": 11301
+    },
+    "vendor/rv2-js/pattern.js": {
+      "upstream_path": "docs/js/pattern.js",
+      "sha256": "028b1dd39f220aa05e8c5537df7bba7a41b99b9b77fa01569a32fd91a8dcac55",
+      "bytes": 6901
+    },
+    "vendor/rv2-js/vertex.js": {
+      "upstream_path": "docs/js/vertex.js",
+      "sha256": "7b6df5dc632bddba1ba370eb5fca9071e0cfa88167943e6a4b00ae14860c2d32",
+      "bytes": 11426
+    },
+    "src/rv2_gomoku/data/gomoku.json": {
+      "upstream_path": "docs/data/gomoku.json",
+      "sha256": "aaae32144f8445d12ac643e2d42ee7448b0dc671bf3997ef286b1eb185b08afe",
+      "bytes": 392155
+    }
+  }
+}
